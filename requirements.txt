@@ -1,0 +1,12 @@
+pymupdf==1.26.4
+chromadb
+ollama
+fastapi
+uvicorn
+python-multipart
+pyjwt
+streamlit
+requests
+python-dotenv
+python-docx
+reportlab

@@ -1,0 +1,14 @@
+venv/
+.venv/
+db/
+data/
+audit.db
+__pycache__/
+*.py[cod]
+.env
+*.env
+.sf/
+blobs/
+manifests/
+manifests-v2/
+metadata/
